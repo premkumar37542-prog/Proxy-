@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>InstaGrow - Instagram Followers</title>
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:#e1306c;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#222;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:18px;
+}
+
+.hero{
+text-align:center;
+padding:60px;
+background:white;
+}
+
+.packages{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:40px;
+}
+
+.card{
+background:white;
+padding:20px;
+width:200px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+button{
+background:#e1306c;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>InstaGrow</h1>
+<p>Boost Your Instagram Followers</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Followers</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+<h2>Get Real Instagram Growth</h2>
+<p>Buy followers and grow your profile fast</p>
+<button>Start Now</button>
+</section>
+
+<section class="packages">
+
+<div class="card">
+<h3>1000 Followers</h3>
+<p>₹199</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<h3>5000 Followers</h3>
+<p>₹799</p>
+<button>Buy Now</button>
+</div>
+
+<div class="card">
+<h3>10000 Followers</h3>
+<p>₹1499</p>
+<button>Buy Now</button>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 InstaGrow | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
